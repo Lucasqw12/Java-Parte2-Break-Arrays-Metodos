@@ -1,7 +1,7 @@
-# JavaBasicoParte2_BreakArraysMetodos
+# Java-Parte2-Break-Arrays-Metodos
 
-Exercícios e materiais de estudo sobre controle de fluxo, break/continue, arrays e estruturas de repetição em Java.
+Atividades e anotações focadas no domínio de estruturas de repetição, desvio de fluxo (`break` e `continue`) e manipulação de arrays em Java.
 
-## 📄 Conteúdo
-- Exercícios práticos em Java
-- Apostila de referência: `Java_Basico_Parte_2_Break_Arrays_Metodos.pdf`
+## 🧩 Arquivos do módulo
+- Exemplos e tarefas implementadas em Java
+- Documento de estudo: `Java_Basico_Parte_2_Break_Arrays_Metodos.pdf`
